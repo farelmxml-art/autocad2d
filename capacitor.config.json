@@ -1,0 +1,9 @@
+{
+  "appId": "com.cadmobile.autocad2d",
+  "appName": "AutoCAD 2D Mobile",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "android": {
+    "allowMixedContent": true
+  }
+}
